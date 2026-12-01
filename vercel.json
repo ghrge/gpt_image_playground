@@ -1,18 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": {
-    "deploymentEnabled": false
-  }
   "services": {
     "web": {
       "root": ".",
       "framework": "vite",
       "outputDirectory": "dist"
-    },
-    "src-tauri": {
-      "root": "src-tauri",
-      "runtime": "rust",
-      "ignoreCommand": "exit 0"
     }
   },
   "rewrites": [
